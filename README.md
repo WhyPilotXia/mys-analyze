@@ -124,3 +124,14 @@ POST .../web/queryQRLoginStatus
 
 - craft-anything（storytold）评估过：无 Windows 预编译、APK 反编译依赖 JEB/apktool、无 SSL 去 pinning 能力，对本场景过重，已移除；jadx 足够。
 - 抓包工具：Fiddler Classic（.saz），HTTPS 解密对**网页端**有效；App 本身有证书固定，未做去 pinning（本次通过网页端抓包 + 静态分析绕过了这个需求）。
+
+## 图示
+
+<img width="1280" height="2816" alt="c7053f61316ef4f8a023a971d26dd7f2_720" src="https://github.com/user-attachments/assets/3019b7e9-f0bf-442b-ac44-bd784b935935" />
+
+<img width="1280" height="2816" alt="72ba5eb541b5c4358d1b5048f5197851_720" src="https://github.com/user-attachments/assets/dcf12a1b-ea06-46a5-a4ec-b643d32ada4c" />
+
+<img width="563" height="375" alt="image" src="https://github.com/user-attachments/assets/6323588f-0fa8-4a39-9ba7-52dd55accce4" />
+
+
+
