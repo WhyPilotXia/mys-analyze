@@ -1,0 +1,50 @@
+package z50;
+
+/* loaded from: E:\git包\mys-analyze\apk-unzipped\classes5.dex */
+public class b {
+    public static final java.lang.String A = "WEB_MESSAGE_PORT_CLOSE";
+    public static final java.lang.String B = "WEB_MESSAGE_PORT_SET_MESSAGE_CALLBACK";
+    public static final java.lang.String C = "CREATE_WEB_MESSAGE_CHANNEL";
+    public static final java.lang.String D = "POST_WEB_MESSAGE";
+    public static final java.lang.String E = "WEB_MESSAGE_CALLBACK_ON_MESSAGE";
+    public static final java.lang.String F = "GET_WEB_VIEW_CLIENT";
+    public static final java.lang.String G = "GET_WEB_CHROME_CLIENT";
+    public static final java.lang.String H = "PROXY_OVERRIDE:3";
+    public static final java.lang.String I = "SUPPRESS_ERROR_PAGE";
+    public static final java.lang.String J = "GET_WEB_VIEW_RENDERER";
+    public static final java.lang.String K = "WEB_VIEW_RENDERER_TERMINATE";
+    public static final java.lang.String L = "TRACING_CONTROLLER_BASIC_USAGE";
+    public static final java.lang.String M = "WEB_VIEW_RENDERER_CLIENT_BASIC_USAGE";
+    public static final java.lang.String N = "MULTI_PROCESS_QUERY";
+    public static final java.lang.String O = "FORCE_DARK";
+    public static final java.lang.String P = "FORCE_DARK_BEHAVIOR";
+    public static final java.lang.String Q = "WEB_MESSAGE_LISTENER";
+    public static final java.lang.String R = "SET_SUPPORT_LIBRARY_VERSION";
+    public static final java.lang.String S = "DOCUMENT_START_SCRIPT:1";
+    public static final java.lang.String a = ":dev";
+    public static final java.lang.String b = "VISUAL_STATE_CALLBACK";
+    public static final java.lang.String c = "RECEIVE_WEB_RESOURCE_ERROR";
+    public static final java.lang.String d = "RECEIVE_HTTP_ERROR";
+    public static final java.lang.String e = "SAFE_BROWSING_HIT";
+    public static final java.lang.String f = "SHOULD_OVERRIDE_WITH_REDIRECTS";
+    public static final java.lang.String g = "OFF_SCREEN_PRERASTER";
+    public static final java.lang.String h = "SAFE_BROWSING_ENABLE";
+    public static final java.lang.String i = "DISABLED_ACTION_MODE_MENU_ITEMS";
+    public static final java.lang.String j = "START_SAFE_BROWSING";
+    public static final java.lang.String k = "SAFE_BROWSING_ALLOWLIST";
+    public static final java.lang.String l = "SAFE_BROWSING_WHITELIST";
+    public static final java.lang.String m = "SAFE_BROWSING_PRIVACY_POLICY_URL";
+    public static final java.lang.String n = "SERVICE_WORKER_BASIC_USAGE";
+    public static final java.lang.String o = "SERVICE_WORKER_SHOULD_INTERCEPT_REQUEST";
+    public static final java.lang.String p = "SERVICE_WORKER_CACHE_MODE";
+    public static final java.lang.String q = "SERVICE_WORKER_CONTENT_ACCESS";
+    public static final java.lang.String r = "SERVICE_WORKER_FILE_ACCESS";
+    public static final java.lang.String s = "SERVICE_WORKER_BLOCK_NETWORK_LOADS";
+    public static final java.lang.String t = "WEB_RESOURCE_REQUEST_IS_REDIRECT";
+    public static final java.lang.String u = "WEB_RESOURCE_ERROR_GET_DESCRIPTION";
+    public static final java.lang.String v = "WEB_RESOURCE_ERROR_GET_CODE";
+    public static final java.lang.String w = "SAFE_BROWSING_RESPONSE_BACK_TO_SAFETY";
+    public static final java.lang.String x = "SAFE_BROWSING_RESPONSE_PROCEED";
+    public static final java.lang.String y = "SAFE_BROWSING_RESPONSE_SHOW_INTERSTITIAL";
+    public static final java.lang.String z = "WEB_MESSAGE_PORT_POST_MESSAGE";
+}

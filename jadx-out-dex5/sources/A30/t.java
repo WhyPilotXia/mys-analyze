@@ -1,0 +1,82 @@
+package A30;
+
+/* loaded from: E:\git包\mys-analyze\apk-unzipped\classes5.dex */
+public final class t {
+    public static final int A = 3;
+    public static final int B = 4;
+    public static final int C = 5;
+    public static final int D = 6;
+    public static final int E = 7;
+    public static final int F = 8;
+    public static final java.util.List<F30.C0229a> G;
+    public static final F30.F a;
+    public static final F30.C0236h b;
+    public static final F30.C0233e c;
+    public static final F30.H d;
+    public static final F30.B e;
+    public static final F30.A f;
+    public static final F30.B g;
+    public static final F30.s h;
+    public static final F30.H i;
+    public static final F30.H j;
+    public static final F30.r k;
+    public static final F30.r l;
+    public static final F30.B m;
+    public static final int n = 1;
+    public static final int o = 2;
+    public static final int p = 3;
+    public static final int q = 4;
+    public static final int r = 5;
+    public static final F30.o s;
+    public static final F30.C0231c t;
+    public static final F30.C0231c u;
+    public static final F30.s v;
+    public static final F30.C0236h w;
+    public static final F30.B x;
+    public static final int y = 1;
+    public static final int z = 2;
+
+    static {
+        A30.s sVar = A30.s.EXIF_DIRECTORY_UNKNOWN;
+        F30.F f2 = new F30.F("CFARepeatPatternDim", 33421, 2, sVar);
+        a = f2;
+        F30.C0236h c0236h = new F30.C0236h("CFAPattern2", 33422, -1, sVar);
+        b = c0236h;
+        F30.C0233e c0233e = new F30.C0233e("BatteryLevel", 33423, -1, A30.s.TIFF_DIRECTORY_ROOT);
+        c = c0233e;
+        F30.H h2 = new F30.H("InterColorProfile", 34675, -1, sVar);
+        d = h2;
+        F30.B b2 = new F30.B("Interlace", 34857, sVar);
+        e = b2;
+        A30.s sVar2 = A30.s.EXIF_DIRECTORY_EXIF_IFD;
+        F30.A a2 = new F30.A("TimeZoneOffset", 34858, -1, sVar2);
+        f = a2;
+        F30.B b3 = new F30.B("SelfTimerMode", 34859, sVar2);
+        g = b3;
+        F30.s sVar3 = new F30.s("FlashEnergy", 37387, -1, sVar);
+        h = sVar3;
+        F30.H h3 = new F30.H("SpatialFrequencyResponse", 37388, -1, sVar);
+        i = h3;
+        F30.H h4 = new F30.H("Noise", 37389, -1, sVar);
+        j = h4;
+        F30.r rVar = new F30.r("FocalPlaneXResolution", 37390, sVar);
+        k = rVar;
+        F30.r rVar2 = new F30.r("FocalPlaneYResolution", 37391, sVar);
+        l = rVar2;
+        F30.B b4 = new F30.B("FocalPlaneResolutionUnit", 37392, sVar);
+        m = b4;
+        F30.o oVar = new F30.o("ImageNumber", 37393, sVar2);
+        s = oVar;
+        F30.C0231c c0231c = new F30.C0231c("SecurityClassification", 37394, -1, sVar2);
+        t = c0231c;
+        F30.C0231c c0231c2 = new F30.C0231c("ImageHistory", 37395, -1, sVar2);
+        u = c0231c2;
+        F30.s sVar4 = new F30.s("ExposureIndex", 37397, -1, sVar);
+        v = sVar4;
+        F30.C0236h c0236h2 = new F30.C0236h("TIFF/EPStandardID", 37398, 4, sVar);
+        w = c0236h2;
+        F30.B b5 = new F30.B("SensingMethod", 37399, sVar);
+        x = b5;
+        G = java.util.Collections.unmodifiableList(java.util.Arrays.asList(f2, c0236h, c0233e, h2, b2, a2, b3, sVar3, h3, h4, rVar, rVar2, b4, oVar, c0231c, c0231c2, sVar4, c0236h2, b5));
+    }
+}

@@ -1,0 +1,28 @@
+package D30;
+
+/* loaded from: E:\git包\mys-analyze\apk-unzipped\classes5.dex */
+public class h extends D30.a {
+    public h(int i, int[] iArr, int i2, int i3, int i4) {
+        super(i, iArr, i2, i3, i4);
+    }
+
+    public static int c(int i, int i2, int i3) {
+        double d = (i - 16.0d) * 1.164d;
+        double d2 = i3 - 128.0d;
+        double d3 = i2 - 128.0d;
+        return (d((int) ((1.596d * d2) + d), 0, 255) << 16) | (-16777216) | (d((int) ((d - (d2 * 0.813d)) - (0.392d * d3)), 0, 255) << 8) | d((int) (d + (d3 * 2.017d)), 0, 255);
+    }
+
+    public static int d(int i, int i2, int i3) {
+        return java.lang.Math.min(i3, java.lang.Math.max(i2, i));
+    }
+
+    @Override // D30.a
+    public void b(b30.j jVar, int[] iArr, int i, int i2) throws Z20.h, java.io.IOException {
+        int i3 = iArr[0];
+        double d = i3;
+        double d2 = iArr[2] - 128.0d;
+        double d3 = iArr[1] - 128.0d;
+        jVar.j(i, i2, d((int) (d + (d3 * 1.772d)), 0, 255) | (d((int) ((1.402d * d2) + d), 0, 255) << 16) | (-16777216) | (d((int) ((d - (0.34414d * d3)) - (d2 * 0.71414d)), 0, 255) << 8));
+    }
+}

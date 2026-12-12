@@ -1,0 +1,31 @@
+package v30;
+
+/* renamed from: v30.b, reason: case insensitive filesystem */
+/* loaded from: E:\git包\mys-analyze\apk-unzipped\classes5.dex */
+public class C1647b {
+    public static final v30.C1647b[] d = {new v30.C1647b(1000, "Number of channels, rows, columns, depth, and mode."), new v30.C1647b(1001, "Optional. Macintosh print manager print info record"), new v30.C1647b(1003, "Indexed color table."), new v30.C1647b(n30.C1175b.f, "ResolutionInfo structure"), new v30.C1647b(n30.C1175b.g, "Names of the alpha channels as a series of Pascal strings."), new v30.C1647b(n30.C1175b.h, "DisplayInfo structure"), new v30.C1647b(n30.C1175b.i, "Optional. The caption as a Pascal string."), new v30.C1647b(n30.C1175b.j, "Border information"), new v30.C1647b(n30.C1175b.k, "Background color"), new v30.C1647b(n30.C1175b.l, "Print flags (labels, crop marks, color bars, registration marks, negative, flip, interpolate, caption)"), new v30.C1647b(n30.C1175b.m, "Grayscale and multichannel halftoning information."), new v30.C1647b(n30.C1175b.n, "Color halftoning information"), new v30.C1647b(n30.C1175b.o, "Duotone halftoning information"), new v30.C1647b(n30.C1175b.p, "Grayscale and multichannel transfer function"), new v30.C1647b(n30.C1175b.q, "Color transfer functions"), new v30.C1647b(n30.C1175b.r, "Duotone transfer functions"), new v30.C1647b(n30.C1175b.s, "Duotone image information"), new v30.C1647b(n30.C1175b.t, "Effective black and white values for the dot range."), new v30.C1647b(n30.C1175b.u, "Obsolete"), new v30.C1647b(n30.C1175b.v, "EPS options"), new v30.C1647b(n30.C1175b.w, "Quick Mask information"), new v30.C1647b(1023, "Obsolete"), new v30.C1647b(1024, "Layer state information"), new v30.C1647b(n30.C1175b.z, "Working path (not saved)"), new v30.C1647b(n30.C1175b.A, "Layers group information"), new v30.C1647b(n30.C1175b.B, "Obsolete"), new v30.C1647b(n30.C1175b.C, "IPTC-NAA record"), new v30.C1647b(n30.C1175b.D, "Image mode for raw format files"), new v30.C1647b(n30.C1175b.E, "JPEG quality"), new v30.C1647b(n30.C1175b.F, "Grid and guides information"), new v30.C1647b(n30.C1175b.G, "Thumbnail resource"), new v30.C1647b(n30.C1175b.H, "Copyright flag"), new v30.C1647b(n30.C1175b.I, "URL"), new v30.C1647b(n30.C1175b.J, "Thumbnail resource"), new v30.C1647b(n30.C1175b.K, "Global lighting angle for effects layer"), new v30.C1647b(n30.C1175b.L, "Color samplers resource"), new v30.C1647b(1039, "ICC Profile"), new v30.C1647b(1040, "Watermark"), new v30.C1647b(n30.C1175b.O, "ICC Untagged. Disables any assumed profile handling when opening the file"), new v30.C1647b(n30.C1175b.P, "Effects visible. global flag to show/hide all the effects layer. Only present when they are hidden."), new v30.C1647b(n30.C1175b.Q, "Spot Halftone"), new v30.C1647b(n30.C1175b.R, "Document specific IDs"), new v30.C1647b(n30.C1175b.S, "Unicode Alpha Names"), new v30.C1647b(n30.C1175b.T, "Indexed Color Table Count. Number of colors in table that are actually defined"), new v30.C1647b(n30.C1175b.U, "Transparency Index. Index of transparent color, if any"), new v30.C1647b(n30.C1175b.V, "Global Altitude"), new v30.C1647b(n30.C1175b.W, "Slices"), new v30.C1647b(n30.C1175b.X, "Workflow URL"), new v30.C1647b(n30.C1175b.Y, "Jump To XPEP"), new v30.C1647b(n30.C1175b.Z, "Alpha Identifiers"), new v30.C1647b(n30.C1175b.a0, "URL List"), new v30.C1647b(n30.C1175b.b0, "Version Info"), new v30.C1647b(n30.C1175b.c0, "EXIF data 1"), new v30.C1647b(n30.C1175b.d0, "EXIF data 3"), new v30.C1647b(1060, "XMP metadata"), new v30.C1647b(n30.C1175b.f0, "Caption digest"), new v30.C1647b(n30.C1175b.g0, "Print scale"), new v30.C1647b(n30.C1175b.h0, "Pixel Aspect Ratio"), new v30.C1647b(n30.C1175b.i0, "Layer Comps"), new v30.C1647b(n30.C1175b.j0, "Alternate Duotone Colors"), new v30.C1647b(n30.C1175b.k0, "Alternate Spot Colors"), new v30.C1647b(1069, "Layer Selection ID(s)"), new v30.C1647b(1070, "HDR Toning information"), new v30.C1647b(1071, "Print info"), new v30.C1647b(1072, "Layer Group(s) Enabled ID"), new v30.C1647b(1073, "Color samplers resource"), new v30.C1647b(1074, "Measurement Scale"), new v30.C1647b(1075, "Timeline Information"), new v30.C1647b(1076, "Sheet Disclosure"), new v30.C1647b(1077, "DisplayInfo structure to support floating point colors"), new v30.C1647b(1078, "Onion Skins"), new v30.C1647b(A40.g.a, "Count Information. Information about the count in the document."), new v30.C1647b(1082, "Print Information. Information about the current print settings in the document. The color management options."), new v30.C1647b(1083, "Print Style. Information about the current print style in the document. The printing marks, labels, ornaments, etc."), new v30.C1647b(1084, "Macintosh NSPrintInfo. Variable OS specific info for Macintosh. NSPrintInfo."), new v30.C1647b(1085, "Windows DEVMODE. Variable OS specific info for Windows. DEVMODE."), new v30.C1647b(1086, "Auto Save File Path"), new v30.C1647b(1087, "Auto Save Format"), new v30.C1647b(1088, "Path Selection State. Information about the current path selection state"), new v30.C1647b(2000, 2998, "Path Information (saved paths)."), new v30.C1647b(n30.C1175b.l0, "Name of clipping path"), new v30.C1647b(Nr.a.f, "Origin Path Info"), new v30.C1647b(Nr.a.g, 4999, "Plug-In resource(s). Resources added by a plug-in"), new v30.C1647b(Nr.a.j, "Image Ready variables. XML representation of variables definition"), new v30.C1647b(7001, "Image Ready data sets"), new v30.C1647b(8000, "Lightroom workflow, if present the document is in the middle of a Lightroom workflow"), new v30.C1647b(10000, "Print flags information (center crop marks, bleed width value, bleed width scale)")};
+    public final int a;
+    public final int b;
+    public final java.lang.String c;
+
+    public C1647b(int i, java.lang.String str) {
+        this.a = i;
+        this.b = i;
+        this.c = str;
+    }
+
+    public static java.lang.String a(int i) {
+        for (v30.C1647b c1647b : d) {
+            if (c1647b.a <= i && i <= c1647b.b) {
+                return c1647b.c;
+            }
+        }
+        return "Unknown";
+    }
+
+    public C1647b(int i, int i2, java.lang.String str) {
+        this.a = i;
+        this.b = i2;
+        this.c = str;
+    }
+}

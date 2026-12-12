@@ -1,0 +1,141 @@
+﻿ ActionTicketEntity(actionTicket=
+ getCookieTokenBySTokenV1$default
+!createActionTicketByToken$default
+"account/auth/api/getLTokenBySToken
+"cancelQRLogin$passport_sdk_release
+"common/aigis/api/checkSmartCaptcha
+#confirmQRLogin$passport_sdk_release
+#TapActionTicketEntity(actionTicket=
+$getCookieAccountInfoBySToken$default
+&account/ma-cn-passport/app/scanQRLogin
+&createThirdpartyBindMobileActionTicket
+(account/ma-cn-passport/app/cancelQRLogin
+)account/ma-cn-passport/app/confirmQRLogin
+*account/ma-cn-passport/app/loginByPassword
+*account/ma-cn-session/app/getTokenBySToken
+.createThirdpartyBindMobileActionTicket$default
+.requestCookieAccountInfoBySToken() needReload=
+:Lcom/mihoyo/platform/thirdparty/tap/TapActionTicketResult;
+;[Lcom/mihoyo/platform/thirdparty/tap/TapActionTicketResult;
+;Lcom/mihoyo/platform/account/sdk/callback/IQRLoginCallback;
+;Lcom/mihoyo/platform/account/sdk/entity/ActionTicketEntity;
+@Lcom/mihoyo/platform/account/sdk/callback/IActionTicketCallback;
+[Lcom/mihoyo/platform/account/sdk/login/qr/PorteQRLoginManager$fetchQRStatus$wrapCallback$1;
+[Super calls with default arguments not supported in this target, function: getTokenBySToken
+\Super calls with default arguments not supported in this target, function: getLTokenBySToken
+^Super calls with default arguments not supported in this target, function: getTokenByGameToken
++common/aigis/api/createBySmartCaptchaTicket
+<Lcom/mihoyo/platform/account/sdk/login/qr/QRLoginApiService;
+<Lcom/mihoyo/platform/account/sdk/login/qr/ScanQRLoginEntity;
+=Lcom/mihoyo/platform/account/miyosummer/view/qr/QRLoginUtils;
+=requestCookieAccountInfoBySToken() refreshCookieToken success
+>Lcom/mihoyo/platform/account/sdk/login/qr/PorteQRLoginManager;
+4account/ma-cn-verifier/app/createActionTicketByToken
+5Lcom/mihoyo/hyperion/biz/login/bean/ActionTicketBean;
+7Lcom/mihoyo/platform/account/sdk/constant/QRLoginStage;
+8[Lcom/mihoyo/platform/account/sdk/constant/QRLoginStage;
+access$loginByPassword
+-account/auth/api/getCookieAccountInfoBySToken
+-account/ma-cn-session/app/getTokenByGameToken
+ALcom/mihoyo/platform/account/miyosummer/view/qr/QRLoginPresenter;
+ALcom/mihoyo/platform/account/sdk/login/tap/TapActionTicketEntity;
+BLcom/mihoyo/platform/account/sdk/webview/js/GetActionTicketBridge;
+cancelQRLogin
+cancelQRLogin$default
+common/aigis/api/preCheck
+confirmQRLogin
+confirmQRLogin$default
+confirmQRLoginUI
+createActionTicket
+createActionTicketByToken
+CrequestCookieAccountInfoBySToken() refreshCookieToken failed, code=
+DLcom/mihoyo/platform/account/sdk/login/LoginManager$loginBySToken$1;
+DLcom/mihoyo/platform/account/sdk/login/LoginManager$loginBySToken$2;
+dSuper calls with default arguments not supported in this target, function: createActionTicketByToken
+Faccount/ma-cn-verifier/verifier/createThirdpartyBindMobileActionTicket
+FLcom/mihoyo/platform/account/sdk/login/LoginManager$loginByPassword$1;
+FLcom/mihoyo/platform/account/sdk/login/LoginManager$loginByPassword$2;
+getActionTicket
+getActionTicketBeforeBind
+getCookieAccountInfoBySToken
+getCookieTokenBySToken
+getCookieTokenBySToken$default
+getCookieTokenBySTokenV1
+getLTokenBySToken
+getLTokenBySToken$default
+getLTokenBySTokenV1
+getTokenByGameToken
+getTokenByGameToken$default
+getTokenBySToken
+getTokenBySToken$default
+gSuper calls with default arguments not supported in this target, function: getCookieAccountInfoBySToken
+HLcom/mihoyo/platform/account/sdk/login/LoginManager$getLTokenBySToken$1;
+HLcom/mihoyo/platform/account/sdk/login/LoginManager$getLTokenBySToken$2;
+HLcom/mihoyo/platform/account/sdk/login/LoginManager$loginByPassword$1$1;
+HLcom/mihoyo/platform/account/sdk/login/LoginManager$loginByPassword$1$2;
+HLcom/mihoyo/platform/account/sdk/login/LoginManager$loginByPassword$1$3;
+HLcom/mihoyo/platform/account/sdk/login/LoginManager$loginByPassword$1$4;
+HLcom/mihoyo/platform/account/sdk/login/LoginManager$loginByPassword$1$5;
+HLcom/mihoyo/platform/account/sdk/login/LoginManager$loginByPassword$1$6;
+ILcom/mihoyo/platform/account/sdk/login/qr/QRLoginApiService$DefaultImpls;
+JLcom/mihoyo/platform/account/miyosummer/view/qr/QRLoginUtils$WhenMappings;
+JLcom/mihoyo/platform/account/sdk/login/LoginManager$getLTokenBySTokenV1$1;
+JLcom/mihoyo/platform/account/sdk/login/LoginManager$getLTokenBySTokenV1$2;
+KLcom/mihoyo/platform/account/sdk/webview/js/GetActionTicketBridge$invoke$1;
+KLcom/mihoyo/platform/account/sdk/webview/js/GetActionTicketBridge$invoke$2;
+LLcom/mihoyo/platform/account/sdk/login/qr/PorteQRLoginManager$pandaQRScan$1;
+LLcom/mihoyo/platform/account/sdk/login/qr/PorteQRLoginManager$pandaQRScan$2;
+loginByPassword
+loginByPassword$default
+loginBySToken
+MLcom/mihoyo/platform/account/sdk/login/LoginManager$getCookieTokenBySToken$1;
+MLcom/mihoyo/platform/account/sdk/login/LoginManager$getCookieTokenBySToken$2;
+NLcom/mihoyo/platform/account/sdk/login/qr/PorteQRLoginManager$cancelQRLogin$1;
+NLcom/mihoyo/platform/account/sdk/login/qr/PorteQRLoginManager$cancelQRLogin$2;
+NLcom/mihoyo/platform/account/sdk/login/qr/PorteQRLoginManager$fetchQRStatus$1;
+NLcom/mihoyo/platform/account/sdk/login/qr/PorteQRLoginManager$fetchQRStatus$2;
+OLcom/mihoyo/platform/account/sdk/login/LoginManager$getCookieTokenBySTokenV1$1;
+OLcom/mihoyo/platform/account/sdk/login/LoginManager$getCookieTokenBySTokenV1$2;
+OLcom/mihoyo/platform/account/sdk/login/qr/PorteQRLoginManager$confirmQRLogin$1;
+OLcom/mihoyo/platform/account/sdk/login/qr/PorteQRLoginManager$confirmQRLogin$2;
+OLcom/mihoyo/platform/account/sdk/login/qr/PorteQRLoginManager$passportQRScan$1;
+OLcom/mihoyo/platform/account/sdk/login/qr/PorteQRLoginManager$passportQRScan$2;
+onCreateActionTicketResult
+PLcom/mihoyo/platform/account/miyosummer/view/qr/QRLoginPresenter$confirmLogin$1;
+PLcom/mihoyo/platform/account/miyosummer/view/qr/QRLoginUtils$confirmQRLoginUI$1;
+QLcom/mihoyo/platform/account/sdk/login/qr/PorteQRLoginManager$confirmQRLogin$1$1;
+QLcom/mihoyo/platform/account/sdk/login/qr/PorteQRLoginManager$confirmQRLogin$1$2;
+QLcom/mihoyo/platform/account/sdk/login/qr/PorteQRLoginManager$confirmQRLogin$1$3;
+qSuper calls with default arguments not supported in this target, function: createThirdpartyBindMobileActionTicket
+reportConfirmQRLoginFinish
+reportConfirmQRLoginStart
+reportQRLogin
+scanQRLogin
+scanQRLogin response data null!
+scanQRLogin$default
+ScanQRLoginEntity(appId=
+TLcom/mihoyo/platform/account/sdk/login/bind/BindManager$getActionTicketBeforeBind$1;
+TLcom/mihoyo/platform/account/sdk/login/bind/BindManager$getActionTicketBeforeBind$2;
+token_types
+ULcom/mihoyo/platform/account/sdk/login/tap/PorteTapLoginManager$createActionTicket$1;
+ULcom/mihoyo/platform/account/sdk/login/tap/PorteTapLoginManager$createActionTicket$2;
+VSuper calls with default arguments not supported in this target, function: scanQRLogin
+x-rpc-account_version
+x-rpc-aigis
+x-rpc-app_id
+x-rpc-app_version
+x-rpc-auto_test
+x-rpc-client_type
+x-rpc-device_fp
+x-rpc-device_id
+x-rpc-device_model
+x-rpc-device_name
+x-rpc-game_biz
+x-rpc-lifecycle_id
+x-rpc-lrsag
+x-rpc-sdk_version
+x-rpc-sys_version
+x-rpc-verify
+XSuper calls with default arguments not supported in this target, function: cancelQRLogin
+YSuper calls with default arguments not supported in this target, function: confirmQRLogin
+ZSuper calls with default arguments not supported in this target, function: loginByPassword
